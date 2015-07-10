@@ -1,4 +1,3 @@
-# KVV JAVA API
 A Java library providing access to KVV public transport data.
 
 ## Simple Usage
